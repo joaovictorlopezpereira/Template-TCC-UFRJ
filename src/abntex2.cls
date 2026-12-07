@@ -1101,4 +1101,5 @@
 % Evitando que os warnings "No `datatool' support for dialect `english'" e
 % No `datatool' support for dialect `brazilian', que não são responsabilidade
 % do abntex resolver, sejam escondidos
-\PassOptionsToPackage{lang-warn=false}{datatool-base}
+% \PassOptionsToPackage{lang-warn=false}{datatool-base}
+
