@@ -3,6 +3,7 @@
 Modifications applied to the TCC template available at the [UFRJ Institute of Computing Website](https://ic.ufrj.br/info/tcc-bcc/), accessed on October 16, 2026.
 
 - Add spacing between chapters in TOC
+- Allow math calculations to break pages
 - Fix "lista de siglas" name to ABNT standards
 - Fix inconsistencies and errors in comments
 - Fix incorrect quotation marks
