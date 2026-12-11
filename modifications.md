@@ -20,6 +20,7 @@ Modifications applied to the TCC template available at the [UFRJ Institute of Co
 - Remove empty spaces
 - Remove redundant font commands
 - Remove some lines of code that do nothing
+- Remove unnecessary blank pages between back matter elements
 - Remove unused `.tex` files
 - Remove unused entries in [`glossario.tex`](src/elementos-postextuais/glossario.tex)
 - Remove unused images
